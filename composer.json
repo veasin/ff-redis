@@ -1,0 +1,28 @@
+{
+  "name":"veasin/ff-redis",
+  "description":"Redis connection pool, queue driver, and cache driver for ff framework",
+  "homepage":"https://github.com/veasin/ff",
+  "type":"library",
+  "license":"LGPL-3.0-or-later",
+  "authors":[
+	{
+	  "name":"Vea",
+	  "email":"vea@live.cn"
+	}
+  ],
+  "require":{
+	"php":">=8.4",
+	"veasin/ff":">=0.3.0",
+    "ext-redis":"*"
+  },
+  "minimum-stability":"dev",
+  "prefer-stable":true,
+  "autoload":{
+	"files":[
+	  "src/resource/redis.php",
+	  "src/queue/redis.php",
+	  "src/cache/redis.php",
+	  "bootstrap.php"
+	]
+  }
+}
